@@ -1,0 +1,17 @@
+﻿PRONTO! O MOD ESTÁ INSTALADO.
+
+Como jogar com um amigo
+1. Os dois instalam o mod, na mesma versão.
+2. Pela internet: os dois entram na mesma rede do Radmin VPN (grátis).
+3. Abra o jogo e, no menu principal, entre em CO-OP MODE.
+4. Quem hospeda escolhe HOST GAME.
+5. O amigo escolhe JOIN GAME e entra na partida da lista. Se ela não aparecer, ele digita o IP do Radmin de quem hospeda.
+6. Quem hospeda aperta START GAME.
+
+Se der problema
+- A partida não aparece: confira se o Firewall do Windows liberou o jogo nos dois PCs.
+- Arquivos de registro do mod: sdcoop.log, na pasta do jogo.
+
+Para tirar o mod
+Configurações do Windows > Aplicativos > Sleeping Dogs Co-op > Desinstalar.
+Se você tinha outro mod com dinput8.dll, ele volta sozinho.

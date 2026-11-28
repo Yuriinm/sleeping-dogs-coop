@@ -1,0 +1,4 @@
+Copiados sem mudancas do coop-anything (MIT, LICENSE):
+  tools/bridge/bridge_client.py
+  tools/gameslot/gameslot.py
+Origem: https://github.com/cranebeaker/coop-anything  commit e83fc57 (2026-11-17)

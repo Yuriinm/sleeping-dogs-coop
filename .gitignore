@@ -1,0 +1,24 @@
+# Saídas de build e testes
+build/
+teste_copias/
+testes/resultados/
+testes/local/
+*.dmp
+*.log
+*.pdb
+*.obj
+*.ilk
+
+# Notas privadas (triagem, rascunhos): nunca vão para um repositório público
+local/
+
+# Arquivos do jogo nunca entram
+*.big
+*.bix
+*.exe
+
+# Bibliotecas clonadas (commit em third_party/VERSOES.txt)
+third_party/enet/
+third_party/imgui/
+third_party/minhook/
+__pycache__/

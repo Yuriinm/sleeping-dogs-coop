@@ -1,0 +1,4 @@
+coopbridge (tools/bridge do coop-anything)
+Origem: https://github.com/cranebeaker/coop-anything
+Commit: e83fc57 (2026-11-17)
+Arquivos: include/coopbridge/server.h e json.h, sem mudancas. Licenca MIT (LICENSE).
