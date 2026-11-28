@@ -69,7 +69,9 @@ As imagens mostram o jogo rodando com o mod. Algumas são prévias (mockups) fei
 2. Rode o instalador. Ele acha o jogo na Steam sozinho; se não achar, você escolhe a pasta.
 3. Abra o jogo. **F8** abre o console do mod.
 
-O instalador **não tem assinatura digital** (por isso o Windows pode avisar). O link da análise no VirusTotal fica junto do release.
+O instalador **não tem assinatura digital** (por isso o Windows pode avisar).
+
+> 🛡️ **VirusTotal:** em breve vou colocar aqui e no release o link da análise do instalador no VirusTotal, para todo mundo ficar mais tranquilo. Se você preferir esperar o link, ou não quiser baixar, tudo bem: o código está todo aqui no repositório para quem quiser olhar.
 
 **Desinstalar:** pelo "Aplicativos" do Windows. Os arquivos do jogo ficam intactos.
 
